@@ -62,3 +62,4 @@ Render a short preview range before committing to a full clip. That single habit
 Hitpaw Video Enhancer is a product of its respective developer. This page is an independent write up and is not affiliated with or endorsed by the vendor. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:1059f7711a -->
+
